@@ -53,6 +53,43 @@
     <div class="devlog">
 
       <article>
+        <time datetime="2026-12-01">2026.12.01</time>
+        <h2><span class="ko">때리면 반드시 반응이 나오고, 달리다 보면 숨이 찹니다</span><span class="en">Every hit now gets a reaction, and running leaves you out of breath</span></h2>
+      <p class="ko">닷새 치입니다.<br>이번에는 맞는 반응과 달리기를 손보고, 스쿠터와 자전거를 탄 동작을 새로 넣었습니다. 편의점 점원도 할 일이 생겼고, 곳곳에서 끊기던 것도 많이 잡았습니다.</p>
+      <p class="en">This one covers five days.<br>This time I worked on hit reactions and running, and added new riding animations for scooters and bicycles. The convenience store clerk got things to do, and I tracked down a lot of stutters all over the game.</p>
+      <p class="ko">먼저 맞는 반응입니다.<br>지난번에 맞을 때 상체가 물리로 휘청이는 반응을 NPC에게 다시 켰다고 했는데, 이번에 그 물리 반응을 통째로 지웠습니다. 이제 맞는 반응은 모션으로만 하고, 물리는 맞았는지 판정할 때와 쓰러지거나 죽거나 차에 치일 때만 씁니다.<br>대신 원칙을 하나 세웠습니다. 때렸으면 슈퍼아머가 아닌 이상 반드시 움직여야 합니다. 서 있는 사람은 하던 동작을 끊고 맞은 부위에 맞춰 반응하고, 떠 있거나 쓰러지는 사람은 자세를 유지한 채 상체가 움찔합니다. 누운 사람은 누운 채로 맞고 일어나며, 뜬 몸이나 누운 몸이 맞았다고 갑자기 벌떡 서는 일은 없게 했습니다.</p>
+      <p class="en">First, hit reactions.<br>Last time I said I'd turned the physics upper-body reaction back on for NPCs; this time I deleted that physics reaction altogether. Hit reactions are now animation only, and physics is used just for detecting hits and for falling, dying, and getting hit by a car.<br>In exchange I set one rule: if you hit someone, they have to move unless they have super armor. A standing person drops what they were doing and reacts according to where they were hit, and someone airborne or falling keeps their pose while the upper body flinches. A downed person takes the hit lying down and then gets up, and an airborne or downed body never snaps upright just because it got hit.</p>
+      <figure>
+        <img src="img/2026-12-01-1.webp" alt="국밥집 앞에서 양복 입은 남자 여럿에게 둘러싸인 남자가 주먹을 맞부딪치며 흰 섬광이 튀는 장면" loading="lazy">
+        <figcaption><span class="ko">국밥집 앞에서 여럿과 맞붙는 중입니다.</span><span class="en">Taking on a group in front of a soup restaurant.</span></figcaption>
+      </figure>
+      <p class="ko">달리기에는 숨이 생겼습니다.<br>땅에서 6초를 달리면 지쳐서 달리는 자세가 바뀌고 "슉, 슉" 숨소리가 납니다. 3초면 다시 차오르고, 지쳐도 속도나 조작은 그대로입니다. 평소 달리는 동작도 새것으로 바꿨습니다.<br>달려가서 차는 공격도 달라졌습니다. 플라잉 킥을 빼고 대쉬 니킥을 넣어서, 앞으로 두 번 입력한 뒤 강공격을 누르면 대쉬를 끊고 바로 뛰어듭니다. 한참 달려야 나가던 기술은 필요한 거리를 10m에서 8m로 줄였고, 같은 방향을 세 번 입력하면 거리 없이도 바로 열립니다. 달리다가 방향을 꺾는 동안에도 달리는 중으로 칩니다.</p>
+      <p class="en">Running now has stamina.<br>After 6 seconds of running on the ground you get tired: the running pose changes and you hear sharp panting. It refills in 3 seconds, and being tired doesn't change your speed or controls. I also swapped the normal running animation for a new one.<br>Running attacks changed too. I took out the flying kick and put in a dash knee: tap forward twice, press heavy attack, and you cut the dash and leap straight in. For the moves that only come out after a long run, I lowered the required distance from 10m to 8m, and tapping the same direction three times unlocks them with no distance at all. Turning while you run still counts as running.</p>
+      <figure>
+        <img src="img/2026-12-01-2.webp" alt="한낮의 횡단보도를 검은 양복 차림 남자가 뒷모습을 보이며 달려서 건너는 장면" loading="lazy">
+        <figcaption><span class="ko">새 달리기 동작으로 길을 건너는 중입니다.</span><span class="en">Crossing the street with the new running animation.</span></figcaption>
+      </figure>
+      <p class="ko">스쿠터와 자전거는 이제 타는 모습이 제대로 나옵니다. 운전석과 뒷좌석에 앉는 자세를 새로 잡았고, 돌 때 몸을 기울여 버티는 동작, 가속과 감속, 멈춰서 발을 딛는 동작, 타고 내리는 동작을 넣었습니다. 자전거는 달리는 속도만큼 페달이 돕니다.</p>
+      <p class="en">Scooters and bicycles now actually look like you're riding them. I made new seated poses for the driver and the back seat, and added leaning into turns, accelerating, braking, putting a foot down when stopped, and getting on and off. On the bicycle the pedals turn as fast as you're going.</p>
+      <figure>
+        <img src="img/2026-12-01-3.webp" alt="양복 입은 남자가 자전거를 타고 몸을 기울이며 횡단보도 위에서 방향을 트는 장면" loading="lazy">
+        <figcaption><span class="ko">자전거를 몸을 기울여 돌리고 있습니다.</span><span class="en">Leaning the bicycle into a turn.</span></figcaption>
+      </figure>
+      <p class="ko">편의점 점원은 카운터 뒤 접이식 의자에 앉아서 TV를 보다가, 담배를 피우다가, 장부를 보거나 라면을 먹거나 좁니다. 손님이 카운터에 오면 하던 걸 멈추고 일어나서 계산하고, 손님이 가면 다시 앉습니다.<br>나무는 때리면 맞은 티가 나게 효과와 껍질 자국, 타격음을 넣었습니다.</p>
+      <p class="en">The convenience store clerk sits on a folding chair behind the counter, watching TV, smoking, going over the ledger, eating ramen, or dozing off. When a customer comes to the counter they stop, stand up, and ring them up, then sit back down once the customer leaves.<br>Hitting a tree now shows, with an effect, a mark on the bark, and an impact sound.</p>
+      <p class="ko">마지막은 끊김입니다. 이번에 꽤 많이 잡았습니다.<br>가드 자세로 서 있는 사람들의 동작이 매번 멈췄다 다시 켜지던 걸 고쳐서 물리 계산 한 번이 11~12.7ms에서 2.2~3.1ms로 줄었습니다. 상점을 여는 데 114~137ms 걸리던 건 3ms 안쪽이 됐고, 기술 탭 미리보기는 1.9초에서 39ms가 됐습니다. 일시정지 메뉴를 열 때의 끊김도 절반쯤으로 줄었습니다. 시내에서 10명과 치고받는 장면은 한 프레임이 20.8ms에서 18.5ms가 됐습니다.<br>거리 사람 쪽에서는 코앞에서 걷는 사람이 간소화된 모습으로 보이던 것, 멀리 앉은 신도가 일어서 보이던 것, 도망치다 벽에 박히던 것을 고쳤습니다.<br>설정에는 최대 프레임 항목이 생겼습니다.</p>
+      <p class="en">Last, stutters. I caught quite a few this time.<br>People standing in guard stance had their animation stopping and restarting constantly; fixing that took one physics step from 11-12.7ms down to 2.2-3.1ms. Opening the shop used to take 114-137ms and is now under 3ms, and the preview in the skill tab went from 1.9 seconds to 39ms. The hitch when opening the pause menu was roughly halved. In a fight against 10 people downtown, a frame went from 20.8ms to 18.5ms.<br>On the street crowd side, I fixed people walking right in front of you showing up as simplified models, distant seated churchgoers appearing to stand, and fleeing people getting stuck in walls.<br>There's also a new maximum frame rate option in settings.</p>
+      <figure>
+        <img src="img/2026-12-01-4.webp" alt="해가 낮게 비치는 시내 차도 한가운데에서 여러 사람이 뒤엉켜 싸우는 장면" loading="lazy">
+        <figcaption><span class="ko">시내 길 한복판에서 벌어진 난투입니다.</span><span class="en">A brawl in the middle of a downtown street.</span></figcaption>
+      </figure>
+      <p class="ko">- 물리 피격 반응 제거, 맞으면 반드시 반응(선·뜬·누운·일어나는 몸마다 다르게)<br>- 달리기 기력(6초 달리고 3초 회복), 새 달리기 동작<br>- 대쉬 니킥, 롱 런 필요 거리 10m → 8m, 같은 방향 세 번 입력<br>- 스쿠터·자전거 탄 자세, 회전·가속·감속·정차, 타고 내리기<br>- 편의점 점원 생활 동작, 나무 타격 효과<br>- 물리 계산 11~12.7ms → 2.2~3.1ms, 상점 열기 3ms 안쪽, 기술 미리보기 1.9초 → 39ms, 10명 난투 20.8ms → 18.5ms<br>- 거리 사람 겉모습·벽 박힘 고침, 최대 프레임 설정, 그래픽 디버그 메뉴</p>
+      <p class="en">- Physics hit reaction removed, every hit gets a reaction (different for standing, airborne, downed, and rising bodies)<br>- Running stamina (6s of running, 3s to recover), new running animation<br>- Dash knee, long run distance 10m → 8m, triple tap in one direction<br>- Scooter and bicycle poses, turning, accelerating, braking, stopping, getting on and off<br>- Convenience store clerk routines, tree hit effects<br>- Physics step 11-12.7ms → 2.2-3.1ms, shop opens under 3ms, skill preview 1.9s → 39ms, 10-person brawl 20.8ms → 18.5ms<br>- Street crowd appearance and wall fixes, max frame rate setting, graphics debug menu</p>
+      <p class="ko">그럼 다음에 또...</p>
+      <p class="en">See you next time...</p>
+      </article>
+
+      <article>
         <time datetime="2026-11-26">2026.11.26</time>
         <h2><span class="ko">쓰러진 몸은 모션으로 일어나고, 움직임 체계는 통째로 갈아타는 중입니다</span><span class="en">Downed bodies now get up with animations, and the whole movement system is being swapped out</span></h2>
       <p class="ko">사흘 치입니다.<br>이번에는 사람이 움직이는 방식 자체를 갈아엎기 시작했습니다. 그 전에 쓰러졌다 일어나는 것과 안마기, 나무와 풀, 야구장 입구도 손봤습니다.</p>
