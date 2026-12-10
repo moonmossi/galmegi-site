@@ -53,6 +53,64 @@
     <div class="devlog">
 
       <article>
+        <time datetime="2026-12-10">2026.12.10</time>
+        <h2><span class="ko">권총을 주워 쏠 수 있게 됐고, 양복 자락이 펄럭입니다</span><span class="en">You can pick up a pistol and shoot it, and the suit jacket now flaps</span></h2>
+      <p class="ko">이번에도 닷새 치입니다.<br>총과 옷자락, 담 오르기, 하늘을 손봤습니다.</p>
+      <p class="en">Another five days.<br>I worked on guns, the jacket hem, climbing walls, and the sky.</p>
+      <p class="ko">먼저 총입니다.<br>바닥에 떨어진 권총을 우클릭으로 줍거나 빈손에서 R을 누르면 꺼낼 수 있고, 우클릭으로 겨눈 뒤 좌클릭으로 한 발씩 쏩니다. 지금은 시험 단계라 총알은 무한으로 해 두었습니다.<br>머리를 맞으면 한 발에 쓰러지고, 맞고도 살아남은 사람은 다리를 절면서 걷게 되며 맞은 자리에서는 잠깐 피가 떨어집니다. 달리다가 겨눔 키를 누르면 달리기를 멈추고 바로 겨눕니다.</p>
+      <p class="en">First, the gun.<br>Right-click to pick up a pistol off the ground, or press R with empty hands to draw it. Aim with right click and fire one shot at a time with left click. It's still experimental, so ammo is unlimited for now.<br>A headshot drops someone in one hit. Anyone who survives a shot limps afterwards, and blood drips from the wound for a while. If you press aim while running, you stop running and aim right away.</p>
+      <figure>
+        <img src="img/2026-12-10-1.webp" alt="안개 낀 도로에서 양복 입은 남자가 권총을 겨누고 있고 앞에 한 사람이 서 있는 장면" loading="lazy">
+        <figcaption><span class="ko">안개 낀 길에서 권총을 겨누고 있습니다.</span><span class="en">Aiming the pistol on a foggy road.</span></figcaption>
+      </figure>
+      <p class="ko">다음은 양복 자락입니다.<br>주인공이 걷고 몸을 돌릴 때 재킷 아랫자락이 따라 흔들립니다. 구현 방식을 한 번 갈아엎었고, 허리를 숙일 때 등 가운데가 몸속으로 파고들던 것은 많이 줄였습니다. 옷을 손본 뒤 바지가 나팔바지처럼 퍼지던 문제도 잡았습니다.</p>
+      <p class="en">Next, the jacket.<br>The bottom of the main character's jacket now swings as he walks and turns. I rebuilt how it works once along the way, and the middle of the back sinks into the body much less when he bends over. I also fixed the trousers flaring out like bell-bottoms after I touched up the outfit.</p>
+      <figure>
+        <img src="img/2026-12-10-2.webp" alt="벤치 옆에 선 양복 입은 남자의 뒷모습" loading="lazy">
+        <figcaption><span class="ko">뒤에서 본 재킷 자락입니다.</span><span class="en">The jacket hem from behind.</span></figcaption>
+      </figure>
+      <p class="ko">담이나 턱을 오를 때는 무릎이 반대로 꺾여 보이던 것을 고치고, 손이 윗면을 제대로 짚도록 했습니다. 오르는 중에 C를 누르면 손을 놓고 아래로 떨어지며, 벽차기는 횟수 제한을 없앴습니다.<br>밀어차기에 맞은 상대는 뒤로 처박히며 넘어집니다.</p>
+      <p class="en">When climbing walls and ledges, I fixed the knees appearing to bend backwards and made the hands actually land on top. Press C while climbing to let go and drop, and there's no longer a limit on wall kicks.<br>Anyone hit by the push kick now gets slammed over backwards.</p>
+      <p class="ko">하늘은 낮과 밤, 노을 그림을 4K로 다시 만들었습니다.</p>
+      <p class="en">I remade the day, night, and sunset skies in 4K.</p>
+      <figure>
+        <img src="img/2026-12-10-3.webp" alt="붉은 노을과 고층 건물을 배경으로 양복 입은 남자가 담배에 불을 붙이는 장면" loading="lazy">
+        <figcaption><span class="ko">새 노을 하늘 아래에서 한 대 붙이는 중입니다.</span><span class="en">Lighting up under the new sunset sky.</span></figcaption>
+      </figure>
+      <p class="ko">주인공과 거리 사람의 겉모습도 구분해서, 이제 주인공 얼굴은 주인공만 씁니다.<br>세워 둔 오토바이는 부딪히면 옆으로 넘어지고 다시 탈 때 일으켜 세웁니다. F12를 누르면 화면 안내를 뺀 4K 스크린샷이 저장됩니다.</p>
+      <p class="en">I also separated the main character's look from the street crowd, so only he wears that face now.<br>Parked motorcycles tip over when something hits them, and you stand them back up when you get on. Pressing F12 saves a 4K screenshot without the HUD.</p>
+      <p class="ko">- 시험 권총(줍기·조준·단발), 부상 걸음, 피 떨어짐<br>- 양복 자락 흔들림<br>- 담 오르기 다리·손 보정, 손 놓기, 벽차기 제한 해제, 밀어차기 넘어뜨리기<br>- 하늘 4K 교체, 주인공과 NPC 외형 분리, 이륜차 넘어짐, F12 스크린샷</p>
+      <p class="en">- Experimental pistol (pick up, aim, single shots), limping, blood drips<br>- Jacket hem motion<br>- Leg and hand fixes while climbing, letting go, unlimited wall kicks, push kick knockdown<br>- 4K skies, separate main character look, two-wheelers tipping over, F12 screenshots</p>
+      <p class="ko">그럼 다음에 또...</p>
+      <p class="en">See you next time...</p>
+      </article>
+
+      <article>
+        <time datetime="2026-12-05">2026.12.05</time>
+        <h2><span class="ko">둘을 같이 누르면 한 바퀴 크게 쓸고, 방송 무대에도 손을 댔습니다</span><span class="en">Press both for one big sweep, plus some work on the broadcast stage</span></h2>
+      <p class="ko">닷새 치입니다.<br>이번에는 전투에 새 기술을 하나 넣고, 방송 무대와 연습 모드, 거리 군중 쪽을 손봤습니다.</p>
+      <p class="en">This one covers five days.<br>This time I added a new move to combat and worked on the broadcast stage, practice mode, and the street crowds.</p>
+      <p class="ko">먼저 새 기술입니다.<br>약공격과 강공격을 거의 동시에 누르면 몸을 크게 돌려 주변을 한 번에 쓸어 버리는데, 미끄러지듯 나가다가 속도가 줄면서 먼지가 같이 돌고 몸 뒤로는 주황색 잔상이 남습니다. 기술이 나가는 동안에는 맞지 않고, 쓰러져 있거나 일어나는 중에도 쓸 수 있어서 여럿에게 둘러싸여 눕혀졌을 때 빠져나오는 수단이 됩니다. 드롭킥 동작도 새것으로 바꿨습니다.</p>
+      <p class="en">First, the new move.<br>If you press light and heavy attack at almost the same time, you spin wide and sweep everything around you. You glide forward and slow down, dust swirls with you, and an orange afterimage trails behind. You can't be hit while it plays, and since it also works while you're down or getting up, it's a way out when a group has you on the ground. I also swapped in a new dropkick animation.</p>
+      <figure>
+        <img src="img/2026-12-05-1.webp" alt="회색 연습장에서 양복 입은 남자가 주황색 잔상을 남기며 몸을 돌려 주변의 사람들을 쓸어 버리는 장면" loading="lazy">
+        <figcaption><span class="ko">연습장에서 새 기술을 써 보는 중입니다.</span><span class="en">Trying the new move in the practice room.</span></figcaption>
+      </figure>
+      <p class="ko">비탈에서 쓰러지면 이제 몸이 바닥 기울기에 맞춰 눕습니다. 슬라이딩할 때는 1인칭 시점의 눈높이도 같이 낮아집니다.</p>
+      <p class="en">When you fall on a slope, your body now lies along the angle of the ground. In first person, your eye height also drops when you slide.</p>
+      <figure>
+        <img src="img/2026-12-05-2.webp" alt="비탈이 이어지는 동네 길을 양복 입은 남자가 달려서 지나가는 장면" loading="lazy">
+        <figcaption><span class="ko">비탈진 동네 길을 달리는 중입니다.</span><span class="en">Running through a sloped neighborhood street.</span></figcaption>
+      </figure>
+      <p class="ko">방송 무대는 출연자의 몸이 움직일 때 부드럽게 따라 흔들리도록 다듬었고, 조명과 무대 연출도 손봤습니다.<br>연습 모드는 Esc 메뉴에서 바로 연습 설정을 열 수 있게 했고, 메뉴 탭을 넘기는 키 안내도 화면에 붙였습니다.<br>거리에서는 앉아 있던 사람이 자기 자리를 벗어나면 모습이 이상하게 보이던 것을 고쳤습니다.</p>
+      <p class="en">On the broadcast stage, performers' bodies now sway softly as they move, and I reworked the lighting and staging.<br>In practice mode you can open the practice settings straight from the Esc menu, and there's now an on-screen hint for the keys that switch menu tabs.<br>On the street, I fixed seated people looking wrong once they left their spot.</p>
+      <p class="ko">- 약·강 동시 입력 큰 휩쓸기(무적, 누운 상태에서 탈출), 드롭킥 동작 교체<br>- 비탈에서 쓰러진 몸 기울기, 슬라이딩 1인칭 눈높이<br>- 방송 출연자 몸 흔들림, 조명·무대 연출<br>- 연습 모드 설정 바로 열기, 메뉴 탭 키 안내<br>- 자리를 벗어난 사람 표시 수정</p>
+      <p class="en">- Big sweep on light + heavy (invincible, escape from the ground), new dropkick animation<br>- Bodies align to slopes, first-person eye height while sliding<br>- Soft body motion for broadcast performers, lighting and staging<br>- Practice settings from the menu, tab key hints<br>- Fixed people who left their seats</p>
+      <p class="ko">그럼 다음에 또...</p>
+      <p class="en">See you next time...</p>
+      </article>
+
+      <article>
         <time datetime="2026-12-01">2026.12.01</time>
         <h2><span class="ko">때리면 반드시 반응이 나오고, 달리다 보면 숨이 찹니다</span><span class="en">Every hit now gets a reaction, and running leaves you out of breath</span></h2>
       <p class="ko">닷새 치입니다.<br>이번에는 맞는 반응과 달리기를 손보고, 스쿠터와 자전거를 탄 동작을 새로 넣었습니다. 편의점 점원도 할 일이 생겼고, 곳곳에서 끊기던 것도 많이 잡았습니다.</p>
